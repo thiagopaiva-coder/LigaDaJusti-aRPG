@@ -1,0 +1,8 @@
+{
+  "name": "Arquivos da Torre",
+  "description": "Repositório tecnológico centralizado e computador principal da Torre de Vigilância para RPG da Liga da Justiça. Organiza regras, poderes, fichas de personagens com cálculos de poder e exportação.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
